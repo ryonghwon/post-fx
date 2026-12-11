@@ -59,11 +59,11 @@ Characters and backgrounds need separate layers for independent adjustments. Pos
 
 ## Interface guides
 
-These captures show the native AE color and lighting controls. See the user guide for the complete workflow.
+These captures show the native AE effect controls with the Lighting group expanded. See the user guide for the complete workflow.
 
-| Color controls | Lighting controls |
+| Effect controls | Lighting controls |
 | --- | --- |
-| ![Color controls](docs/images/color-controls.png) | ![Lighting controls](docs/images/lighting-controls.png) |
+| ![Effect controls](docs/images/effect-controls.png) | ![Lighting controls](docs/images/lighting-controls.png) |
 
 ## Sample scenes
 
