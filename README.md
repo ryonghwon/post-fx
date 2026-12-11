@@ -1,6 +1,6 @@
 <h1 align="center">Post FX</h1>
 <p align="center">Character lighting and color finishing for After Effects.</p>
-<p align="center"><a href="https://github.com/ryonghwon/post-fx/releases/latest">Download</a> | <a href="docs/USAGE.md">User guide</a> | <a href="docs/CONFIGURATION.md">Configuration</a> | <a href="#sample-scenes">Sample scenes</a></p>
+<p align="center"><a href="https://github.com/ryonghwon/post-fx/releases/latest">Download</a> | <a href="https://github.com/ryonghwon/post-fx/releases/download/v0.1.0/Post-FX-Project-0.1.0.zip">AE sample project</a> | <a href="docs/USAGE.md">User guide</a> | <a href="docs/CONFIGURATION.md">Configuration</a> | <a href="#sample-scenes">Sample scenes</a></p>
 
 Post FX brings character lighting, shadows, color correction, and screen effects into the native After Effects effect controls. It reduces repeated finishing work when matching separately prepared characters and backgrounds. Set the light direction, adjust the balance between the lit and shaded areas, and refine the scene's color without building a new stack of effects for each shot.
 
@@ -27,7 +27,7 @@ Download the installer and sample project from [Releases](https://github.com/ryo
 | Download | Package |
 | --- | --- |
 | Mac with Apple Silicon or Intel processor | `Post-FX-0.1.0-macOS-universal.pkg` |
-| AE project with all 12 scenes and linked images | `Post-FX-Project-0.1.0.zip` |
+| AE project with all 12 scenes and linked images | [Post-FX-Project-0.1.0.zip](https://github.com/ryonghwon/post-fx/releases/download/v0.1.0/Post-FX-Project-0.1.0.zip) |
 | File checksums | `SHA256SUMS.txt` |
 
 Quit After Effects, run the Mac installer, and reopen After Effects. Extract the entire sample archive and open `Post-FX-Samples.aep`. Keep the `Footage` folder beside the project.
@@ -63,7 +63,7 @@ These captures show the native AE effect controls with the Lighting group expand
 
 | Effect controls | Lighting controls |
 | --- | --- |
-| ![Effect controls](docs/images/effect-controls.png) | ![Lighting controls](docs/images/lighting-controls.png) |
+| ![Effect controls](docs/images/effect-controls-5330c73e.png) | ![Lighting controls](docs/images/lighting-controls-5330c73e.png) |
 
 ## Sample scenes
 
